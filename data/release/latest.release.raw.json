@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3795668,
       "digest": null,
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2024-08-06T07:44:01Z",
       "updated_at": "2024-08-06T07:44:02Z",
       "browser_download_url": "https://github.com/scmmishra/slick-deploy/releases/download/v0.0.12/slick-deploy_0.0.12_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3567208,
       "digest": null,
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2024-08-06T07:44:01Z",
       "updated_at": "2024-08-06T07:44:02Z",
       "browser_download_url": "https://github.com/scmmishra/slick-deploy/releases/download/v0.0.12/slick-deploy_0.0.12_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3688669,
       "digest": null,
-      "download_count": 113,
+      "download_count": 115,
       "created_at": "2024-08-06T07:44:01Z",
       "updated_at": "2024-08-06T07:44:01Z",
       "browser_download_url": "https://github.com/scmmishra/slick-deploy/releases/download/v0.0.12/slick-deploy_0.0.12_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3389607,
       "digest": null,
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2024-08-06T07:44:01Z",
       "updated_at": "2024-08-06T07:44:01Z",
       "browser_download_url": "https://github.com/scmmishra/slick-deploy/releases/download/v0.0.12/slick-deploy_0.0.12_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3837049,
       "digest": null,
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2024-08-06T07:44:01Z",
       "updated_at": "2024-08-06T07:44:01Z",
       "browser_download_url": "https://github.com/scmmishra/slick-deploy/releases/download/v0.0.12/slick-deploy_0.0.12_windows_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3473311,
       "digest": null,
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2024-08-06T07:44:01Z",
       "updated_at": "2024-08-06T07:44:01Z",
       "browser_download_url": "https://github.com/scmmishra/slick-deploy/releases/download/v0.0.12/slick-deploy_0.0.12_windows_arm64.tar.gz"
